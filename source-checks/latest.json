@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "sourceCheckedAt": "2026-11-29T13:28:26.051440Z",
-  "generatedAt": "2026-11-29T15:35:12Z",
+  "sourceCheckedAt": "2026-11-30T15:35:31.238720Z",
+  "generatedAt": "2026-11-30T17:44:59Z",
   "years": [
     2026
   ],
-  "amendments": 213696,
+  "amendments": 214462,
   "messages": {
-    "path": 58883,
-    "cancel": 168065,
+    "path": 59026,
+    "cancel": 168688,
     "excludedCountertimeVariants": 313,
     "excludedForeignTimingVariants": 3,
     "excludedInvalidTimingVariants": 3
   },
   "catalog": {
-    "variants": 49501,
-    "serviceDays": 2849199,
-    "calls": 523281,
+    "variants": 49608,
+    "serviceDays": 2849114,
+    "calls": 523933,
     "stations": 2748
   },
-  "sha256": "70ce940261c0181f540fbea87425d06724477e6a680b101511d19f1a2e74efe2",
+  "sha256": "8df287c11f729c75a872c83b6be06c3411130f6f8513c896222536f6f71c6b79",
   "sources": [
     {
       "year": 2026,
@@ -28,7 +28,7 @@
         "bytes": 25292951,
         "lastModified": "Tue, 18 Nov 2025 08:34:31 GMT",
         "sha256": "b1b258062cd43a5b527406d9da688432710e1bd962b554fbd343d27bd6a4a031",
-        "checkedAt": "2026-11-29T13:28:26.051440Z"
+        "checkedAt": "2026-11-30T15:35:31.238720Z"
       },
       "months": [
         {
@@ -93,13 +93,13 @@
         },
         {
           "name": "2026-11",
-          "count": 20740,
-          "inventorySHA256": "77b5cb69bb28055050872a5b5dcf5b7054a90e9bbecbacc9b0d4c81e86c29201"
+          "count": 21506,
+          "inventorySHA256": "5325e78c53bc0e5ee3a55635afd30ce53469c6b71d6ad237a980196b1ee27931"
         }
       ],
-      "expectedAmendments": 213696,
+      "expectedAmendments": 214462,
       "complete": true,
-      "sourceCheckedAt": "2026-11-29T13:28:59.413445Z"
+      "sourceCheckedAt": "2026-11-30T15:36:04.869797Z"
     }
   ],
   "excludedVariants": [
