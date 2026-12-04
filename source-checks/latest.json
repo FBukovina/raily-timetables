@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "sourceCheckedAt": "2026-12-03T03:54:46.888576Z",
-  "generatedAt": "2026-12-03T06:29:49Z",
+  "sourceCheckedAt": "2026-12-04T05:17:44.069408Z",
+  "generatedAt": "2026-12-04T07:25:17Z",
   "years": [
     2026
   ],
-  "amendments": 216246,
+  "amendments": 217009,
   "messages": {
-    "path": 59239,
-    "cancel": 170259,
-    "excludedCountertimeVariants": 313,
+    "path": 59325,
+    "cancel": 170936,
+    "excludedCountertimeVariants": 314,
     "excludedForeignTimingVariants": 3,
     "excludedInvalidTimingVariants": 3
   },
   "catalog": {
-    "variants": 49757,
-    "serviceDays": 2848991,
-    "calls": 525193,
+    "variants": 49835,
+    "serviceDays": 2849012,
+    "calls": 525777,
     "stations": 2748
   },
-  "sha256": "dae91d736617fc94ccdcb7c8c918c8feff60bb223a046e9cf95681594971b5b6",
+  "sha256": "b4042f1f62162501b9a0dfb31a475b8325158ad6a6a35de83ac3df232a2f71da",
   "sources": [
     {
       "year": 2026,
@@ -28,7 +28,7 @@
         "bytes": 25292951,
         "lastModified": "Tue, 18 Nov 2025 08:34:31 GMT",
         "sha256": "b1b258062cd43a5b527406d9da688432710e1bd962b554fbd343d27bd6a4a031",
-        "checkedAt": "2026-12-03T03:54:46.888576Z"
+        "checkedAt": "2026-12-04T05:17:44.069408Z"
       },
       "months": [
         {
@@ -98,13 +98,13 @@
         },
         {
           "name": "2026-12",
-          "count": 1632,
-          "inventorySHA256": "58a88b0b58dc9e052e9a0a6ee99ecc04f2b1f2291790a68c5804bedb8ce4f2f8"
+          "count": 2395,
+          "inventorySHA256": "97cbf3526c39229268447db3ef562dfd1cc72a961ecabfe0fc957e195e7302c9"
         }
       ],
-      "expectedAmendments": 216246,
+      "expectedAmendments": 217009,
       "complete": true,
-      "sourceCheckedAt": "2026-12-03T03:55:23.540846Z"
+      "sourceCheckedAt": "2026-12-04T05:18:14.535190Z"
     }
   ],
   "excludedVariants": [
@@ -4279,6 +4279,13 @@
       "pathID": "PA:0054:--KADR409660:01:2026",
       "days": [
         "2026-11-24"
+      ],
+      "reason": "declaredOperationalCountertime"
+    },
+    {
+      "pathID": "PA:0054:--KADR418728:01:2026",
+      "days": [
+        "2026-12-04"
       ],
       "reason": "declaredOperationalCountertime"
     }
