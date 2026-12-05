@@ -1,41 +1,41 @@
 {
   "country": "DE",
-  "sourceCheckedAt": "2026-12-04T07:26:32Z",
-  "generatedAt": "2026-12-04T07:26:50Z",
+  "sourceCheckedAt": "2026-12-05T15:04:42Z",
+  "generatedAt": "2026-12-05T15:05:04Z",
   "feeds": [
     "fv.zip",
     "rv.zip"
   ],
   "trips": {
-    "trips": 147050,
-    "mergedTrips": 35385,
+    "trips": 146684,
+    "mergedTrips": 38853,
     "sameNameStationVariants": 0
   },
   "catalog": {
-    "stations": 8191,
-    "variants": 111665,
-    "patterns": 38745,
-    "patternCalls": 540214,
-    "calls": 1606468,
-    "serviceDays": 1192974
+    "stations": 8217,
+    "variants": 107831,
+    "patterns": 38681,
+    "patternCalls": 546931,
+    "calls": 1596157,
+    "serviceDays": 1230730
   },
-  "sha256": "a0a894430efedd27ddb8965fc44fdf8b6eeb6a9802b9c0b32e2df9d010fa737b",
+  "sha256": "bcd597040bae38bf8ca0b9fd0b93635bde1664c011e72f8e39b28a851043df9b",
   "stationCountries": {
-    "DE": 7104,
-    "PL": 130,
-    "AT": 198,
-    "CZ": 436,
-    "IT": 22,
-    "DK": 14,
     "CH": 141,
-    "NL": 22,
+    "DE": 7127,
     "FR": 53,
+    "AT": 198,
     "SI": 10,
-    "BE": 23,
-    "SK": 4,
     "HU": 14,
-    "SE": 8,
+    "SK": 4,
+    "CZ": 436,
+    "DK": 15,
+    "PL": 132,
+    "IT": 22,
     "HR": 2,
+    "NL": 22,
+    "BE": 23,
+    "SE": 8,
     "LU": 10
   },
   "excludedTrips": []
