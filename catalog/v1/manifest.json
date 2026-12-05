@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "validFrom": "2025-12-14",
+  "validThrough": "2026-12-12",
+  "sourceCheckedAt": "2026-12-05T13:26:12.930364Z",
+  "generatedAt": "2026-12-05T15:03:15Z",
+  "sourceURL": "https://portal.cisjr.cz/pub/draha/celostatni/szdc/",
+  "catalogURL": "https://raw.githubusercontent.com/FBukovina/raily-timetables/catalog/catalog/v1/catalog-2f5e2605c71a7346709f63817f8bd128611e68715568fd0620190299cfe6b045.sqlite.gz",
+  "compressedBytes": 30112207,
+  "uncompressedBytes": 346132480,
+  "sha256": "2f5e2605c71a7346709f63817f8bd128611e68715568fd0620190299cfe6b045"
+}
