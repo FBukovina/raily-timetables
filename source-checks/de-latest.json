@@ -1,7 +1,7 @@
 {
   "country": "DE",
-  "sourceCheckedAt": "2026-12-07T17:11:20Z",
-  "generatedAt": "2026-12-07T17:11:47Z",
+  "sourceCheckedAt": "2026-12-08T17:18:46Z",
+  "generatedAt": "2026-12-08T17:19:15Z",
   "feeds": [
     "fv.zip",
     "rv.zip"
@@ -19,7 +19,7 @@
     "calls": 1596157,
     "serviceDays": 1230730
   },
-  "sha256": "0c233dcffd69fa573d561d886f71cc0d3cc9bedfcb76115c21304e9f801962fa",
+  "sha256": "59ab17d46bcb66b03895626fd5c55bf8b43f5053c698dea8620d7187ec3e5183",
   "stationCountries": {
     "CH": 141,
     "DE": 7127,
