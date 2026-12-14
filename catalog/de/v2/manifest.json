@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "validFrom": "2026-12-14",
+  "validThrough": "2027-01-13",
+  "sourceCheckedAt": "2026-12-14T22:36:54Z",
+  "generatedAt": "2026-12-14T22:37:06Z",
+  "sourceURL": "https://gtfs.de/en/feeds/",
+  "country": "DE",
+  "storage": "patterns",
+  "catalogURL": "https://raw.githubusercontent.com/FBukovina/raily-timetables/catalog/catalog/de/v2/catalog-1051617fab0a53b86d158eee801514be52641dd5aa83fad51fcac946608438e0.sqlite.xz",
+  "compressedBytes": 4758960,
+  "uncompressedBytes": 30760960,
+  "sha256": "1051617fab0a53b86d158eee801514be52641dd5aa83fad51fcac946608438e0",
+  "compression": "xz"
+}
