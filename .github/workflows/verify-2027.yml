@@ -1,0 +1,23 @@
+# Temporary check for fix/cisjr-2027-uppercase-archive: download and build only.
+# Publishes nothing, saves no cache, pushes nothing. Delete with this branch.
+name: Verify 2027 import (no publish)
+on:
+  push:
+    branches: [claude/verify-2027-import]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/publish.py previous
+      - run: python -u scripts/download.py
+      - run: python -u scripts/catalog.py
+      - run: python scripts/publish.py verify --catalog v2 --catalog v1
+      - run: cat site/catalog/v2/manifest.json
