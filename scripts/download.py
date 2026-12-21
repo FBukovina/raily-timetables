@@ -22,6 +22,12 @@ def index(url):
     data,_=request(url)
     parser=Links(); parser.feed(data.decode('utf-8'))
     return sorted(set(urllib.parse.urljoin(url, p) for p in parser.links))
+def annual_url(urls, root, year):
+    """The annual archive as listed. The server is not consistent about case:
+    2026 was published as JR2026.zip, 2027 as JR2027.ZIP."""
+    wanted=f'{root}JR{year}.zip'.lower()
+    matches=[u for u in urls if u.lower()==wanted]
+    return matches[0] if len(matches)==1 else None
 def xml_bytes(data):
     if data.startswith(b'\x1f\x8b'):
         with gzip.GzipFile(fileobj=io.BytesIO(data)) as stream: result=stream.read(MAX_BYTES+1)
@@ -58,8 +64,8 @@ def fetch(item):
             time.sleep(min(2**attempt,30))
 def run(cache,year):
     cache.mkdir(parents=True,exist_ok=True); root=f'{BASE}{year}/'
-    urls=index(root); annual=f'{root}JR{year}.zip'
-    if annual not in urls: raise ValueError(f'Annual archive absent: {annual}')
+    urls=index(root); annual=annual_url(urls,root,year)
+    if not annual: raise ValueError(f'Annual archive absent: {root}JR{year}.zip')
     # Always validate annual source metadata; a revised annual archive invalidates its cache.
     _,headers=request(urllib.request.Request(annual,method='HEAD'))
     annual_meta={'url':annual,'bytes':int(headers['Content-Length']),'lastModified':headers.get('Last-Modified')}
@@ -81,7 +87,7 @@ def run(cache,year):
     months=[u for u in urls if re.search(r'/\d{4}-\d{2}/$',u)]
     inventories=[]
     for month in months:
-        sources=[u for u in index(month) if u.endswith('.xml.zip')]
+        sources=[u for u in index(month) if u.lower().endswith('.xml.zip')]
         if not sources: raise ValueError(f'Empty monthly inventory {month}')
         inventories.append((month,sources))
     observed=dt.datetime.now(dt.timezone.utc).isoformat().replace('+00:00','Z')
@@ -134,8 +140,8 @@ def automatic(cache):
         match=re.search(r'/(\d{4})/$',url)
         if match and year<=int(match.group(1))<=year+1:
             candidate=int(match.group(1))
-            if f'{url}JR{candidate}.zip' in index(url): available.append(candidate)
-    if not available: raise ValueError('No current/upcoming annual archives published')
+            if annual_url(index(url),url,candidate): available.append(candidate)
+    if not available: raise ValueError(f'No current/upcoming annual archives published for {year}-{year+1}')
     cache.mkdir(parents=True,exist_ok=True)
     combined={'years':sorted(available),'complete':False}
     (cache/'inventory.json').write_text(json.dumps(combined,indent=2))
